@@ -1,0 +1,119 @@
+
+/* General styling */
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+    color: #263238;
+}
+
+/* Main heading */
+h1 {
+    color: #243b64;
+    font-weight: bold;
+}
+
+h3 {
+    color: #243b64;
+    font-weight: 600;
+}
+
+/* Dashboard cards */
+.card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* Income card */
+.income-card {
+    background-color: #e3f8e9;
+    color: #198754;
+}
+
+/* Expense card */
+.expense-card {
+    background-color: #fde8e8;
+    color: #dc3545;
+}
+
+/* Balance card */
+.balance-card {
+    background-color: #e5efff;
+    color: #0d6efd;
+}
+
+/* Budget card */
+.budget-card {
+    background-color: #fff3d9;
+    color: #b7791f;
+}
+
+/* Card headings */
+.card h5 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.card h3 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Form controls */
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.2);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+    padding: 9px 18px;
+    font-weight: 600;
+}
+
+/* Table */
+.table {
+    vertical-align: middle;
+}
+
+.table thead {
+    background-color: #243b64;
+    color: white;
+}
+
+.table th {
+    padding: 13px;
+}
+
+.table td {
+    padding: 12px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .card h3 {
+        font-size: 21px;
+    }
+}
